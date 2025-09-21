@@ -22,9 +22,8 @@ import {
   elCloseInfoModal,
   elInfoText,
   elInfoTitle,
+  elButton,
 } from "./html-elements.js";
-
-const elButton = document.getElementById("darkMode");
 
 if (localStorage.getItem("mode") === "dark") {
   document.body.classList.add("dark");

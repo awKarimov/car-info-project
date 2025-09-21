@@ -29,6 +29,7 @@ const elInfoTitle = document.getElementById("infoTitle");
 const elDeleteModal = document.getElementById("popup-modal");
 const elDeletedCar = document.getElementById("deletedCar");
 const elCancelPopupBtn = document.getElementById("cancel-popup-modal");
+const elButton = document.getElementById("darkMode");
 
 export {
   elContainer,
@@ -59,4 +60,5 @@ export {
   elDeleteModal,
   elDeletedCar,
   elCancelPopupBtn,
+  elButton,
 };
